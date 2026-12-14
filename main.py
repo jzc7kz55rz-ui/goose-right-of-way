@@ -1,3 +1,9 @@
+"""One excuse for being late, in a single sentence.
+
+The bus was on time. The goose was also on time, and considerably
+more committed to its position.
+"""
+
 import os
 
 ENTRY = "I left on time, but my bus driver stopped to argue with a goose that had right of way and, honestly, the goose won."
